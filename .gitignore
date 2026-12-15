@@ -1,0 +1,14 @@
+# Video files (excluded due to large size)
+*.mp4
+*.mov
+*.avi
+
+# Python / cache
+__pycache__/
+*.py[cod]
+
+# OS / Editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
