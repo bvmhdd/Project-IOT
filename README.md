@@ -1,6 +1,6 @@
 # AIRA — Artificial Intelligence Research Assistant (Project IoT)
 
-Proyek IoT Semester 5: asisten suara AI portabel berbahasa Indonesia berbasis **ESP32 DevKit 30-pin** dan **XiaoZhi AI Gateway** (`bread-compact-esp32` v2.6.0) dengan DeepSeek V4.
+Proyek IoT Semester 5: asisten suara AI portabel berbahasa Indonesia berbasis **ESP32 DevKit 30-pin** dan **XiaoZhi AI Gateway** (`bread-compact-esp32` v2.6.0) dengan DeepSeek V4..
 
 ## Hardware Utama
 - **MCU:** ESP32 DevKit 30-pin
